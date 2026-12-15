@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 54" role="img" aria-labelledby="t">
+<title id="t">Norte Studio</title>
+<rect x="2" y="5" width="44" height="44" rx="14" fill="#d7fb55"/>
+<path d="M13 36V18h7l12 12V18h6v18h-7L19 24v12z" fill="#15251f"/>
+<text x="58" y="35" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#f5f4ed">norte</text>
+<text x="151" y="35" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#d7fb55">STUDIO</text>
+</svg>

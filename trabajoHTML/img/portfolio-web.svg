@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520">
+<rect width="700" height="520" fill="#c8d6d0"/>
+<rect x="58" y="55" width="584" height="410" rx="18" fill="#15251f"/>
+<rect x="75" y="72" width="550" height="375" rx="8" fill="#f5f4ed"/>
+<rect x="75" y="72" width="550" height="48" fill="#15251f"/>
+<circle cx="99" cy="96" r="6" fill="#f1a48a"/><circle cx="119" cy="96" r="6" fill="#d7fb55"/>
+<text x="108" y="165" fill="#15251f" font-family="Arial" font-size="18">ESTUDIO / ARQUITECTURA</text>
+<text x="108" y="220" fill="#15251f" font-family="Arial" font-size="42" font-weight="bold">Espacios</text>
+<text x="108" y="265" fill="#15251f" font-family="Arial" font-size="42" font-weight="bold">para vivir.</text>
+<rect x="108" y="300" width="205" height="105" fill="#f1a48a"/>
+<rect x="330" y="300" width="260" height="105" fill="#d7fb55"/>
+</svg>

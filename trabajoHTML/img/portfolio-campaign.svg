@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520">
+<rect width="700" height="520" fill="#f1a48a"/>
+<path d="M0 0h700v520H0z" fill="#15251f" opacity=".08"/>
+<circle cx="350" cy="250" r="180" fill="#d7fb55"/>
+<path d="M205 330l145-245 145 245z" fill="#15251f"/>
+<circle cx="350" cy="250" r="55" fill="#f1a48a"/>
+<text x="350" y="475" text-anchor="middle" fill="#15251f" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="5">MENOS RUIDO</text>
+</svg>

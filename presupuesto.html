@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Norte Studio: diseño, identidad visual y desarrollo web en Sevilla.">
+  <title>Presupuesto | Norte Studio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Norte Studio, inicio"><img src="img/logo.svg" alt="Norte Studio"></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="index.html" >Inicio</a>
+      <a href="portfolio.html" >Portfolio</a>
+      <a href="presupuesto.html" aria-current="page">Presupuesto</a>
+      <a href="contacto.html" >Contacto</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="container page-intro">
+    <p class="eyebrow">Cuéntanos qué necesitas</p><h1>Hagamos algo bueno.</h1>
+    <p>Completa el formulario y cuéntanos un poco más sobre tu idea. Revisaremos tu solicitud y nos pondremos en contacto contigo.</p>
+  </section>
+  <section class="container form-layout">
+    <aside class="form-aside">
+      <p class="eyebrow">Tu proyecto, en marcha</p><h2>La primera conversación no cuesta nada.</h2>
+      <p>Cuanta más información nos des, mejor podremos entender el alcance de tu proyecto y preparar una propuesta ajustada.</p>
+      <p><strong>Correo:</strong><br>hola@nortestudio.example</p>
+      <p><strong>Teléfono:</strong><br>+34 954 000 123</p>
+    </aside>
+    <form action="mailto:hola@nortestudio.example" method="post" enctype="text/plain">
+      <div class="form-grid">
+        <div class="field"><label for="nombre">Nombre *</label><input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="70" placeholder="Tu nombre"></div>
+        <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="nombre@correo.com"></div>
+        <div class="field"><label for="telefono">Teléfono *</label><input id="telefono" name="telefono" type="tel" autocomplete="tel" required pattern="[0-9+() .-]{9,20}" title="Introduce un teléfono válido (entre 9 y 20 caracteres)." placeholder="+34 600 000 000"></div>
+        <div class="field"><label for="servicio">Servicio de interés</label><select id="servicio" name="servicio"><option value="">Selecciona una opción</option><option>Identidad de marca</option><option>Diseño web</option><option>Dirección creativa</option><option>Otro</option></select></div>
+        <div class="field field-full"><label for="informacion">Solicite más información *</label><textarea id="informacion" name="informacion" required minlength="10" maxlength="1500" placeholder="Describe brevemente tu proyecto, objetivos y plazos..."></textarea></div>
+      </div>
+      <label class="checkbox" for="privacidad"><input id="privacidad" name="privacidad" type="checkbox" required><span>He leído y acepto la <a href="aviso-legal.html">política de privacidad</a> y el tratamiento de mis datos para responder a esta solicitud. *</span></label>
+      <button class="button button-dark" type="submit">Enviar solicitud</button>
+      <p class="form-note">* Campos obligatorios. El navegador comprobará que los datos requeridos estén cumplimentados antes del envío.</p>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <img class="footer-logo" src="img/logo.svg" alt="Norte Studio">
+      <p>Ideas claras, diseño con intención y experiencias digitales que funcionan.</p>
+      <div class="socials" aria-label="Redes sociales">
+        <a href="https://www.instagram.com/" aria-label="Instagram">IG</a>
+        <a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a>
+        <a href="https://www.behance.net/" aria-label="Behance">Be</a>
+      </div>
+    </div>
+    <div>
+      <h3>Ven a vernos</h3>
+      <address>Calle Feria, 18<br>41003 Sevilla, España</address>
+      <p><a href="mailto:hola@nortestudio.example">hola@nortestudio.example</a><br>+34 954 000 123</p>
+    </div>
+    <div>
+      <h3>Hablemos</h3>
+      <p>¿Tienes una idea entre manos? Cuéntanos qué necesitas y encontraremos la mejor manera de darle forma.</p>
+      <a class="button" href="presupuesto.html">Pedir presupuesto</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Norte Studio. Proyecto académico ficticio.</span>
+    <a href="aviso-legal.html">Aviso legal y privacidad</a>
+  </div>
+</footer>
+</body>
+</html>

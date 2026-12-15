@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520">
+<rect width="700" height="520" fill="#e9e4d8"/>
+<circle cx="540" cy="135" r="115" fill="#d7fb55"/>
+<path d="M0 370L270 120l260 400H0z" fill="#f1a48a"/>
+<rect x="78" y="82" width="310" height="330" rx="8" fill="#15251f"/>
+<text x="112" y="180" fill="#f5f4ed" font-family="Arial" font-size="28" font-weight="bold">CASA</text>
+<text x="112" y="220" fill="#d7fb55" font-family="Arial" font-size="28" font-weight="bold">BOTÁNICA</text>
+<path d="M112 255h220" stroke="#f5f4ed" stroke-width="2"/>
+<text x="112" y="292" fill="#f5f4ed" font-family="Arial" font-size="15">Identidad visual · 2026</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#e9e8df"/>
+<g fill="none" stroke="#fff" stroke-width="34">
+<path d="M-20 120L920 390M90 -20L380 550M640 -30L500 560M-20 440L920 90"/>
+</g>
+<g fill="none" stroke="#c5c8bb" stroke-width="3">
+<path d="M-20 120L920 390M90 -20L380 550M640 -30L500 560M-20 440L920 90"/>
+</g>
+<path d="M0 280C170 230 220 310 350 260S650 170 900 230" fill="none" stroke="#a9c8c0" stroke-width="22"/>
+<path d="M0 280C170 230 220 310 350 260S650 170 900 230" fill="none" stroke="#fff" stroke-width="2"/>
+<circle cx="520" cy="265" r="34" fill="#d7fb55" stroke="#15251f" stroke-width="5"/>
+<path d="M520 245c-12 0-21 9-21 21 0 16 21 38 21 38s21-22 21-38c0-12-9-21-21-21zm0 28a7 7 0 1 1 0-14 7 7 0 0 1 0 14z" fill="#15251f"/>
+<text x="565" y="260" font-family="Arial" font-size="25" font-weight="bold" fill="#15251f">NORTE STUDIO</text>
+<text x="565" y="290" font-family="Arial" font-size="17" fill="#15251f">Calle Feria, 18 · Sevilla</text>
+</svg>
